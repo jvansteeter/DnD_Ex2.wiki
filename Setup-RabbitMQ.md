@@ -1,6 +1,7 @@
 ## For Windows
 * Install Erlang for Windows
   * http://www.erlang.org/download.html
+  * **NOTE:** Erlang installer must be run as an administrator for certain registry keys to be created
 * Install RabbitMQ for Windows
   * https://github.com/rabbitmq/rabbitmq-server/releases/download/v3.7.6/rabbitmq-server-3.7.6.exe
 * Create Environment Variable
