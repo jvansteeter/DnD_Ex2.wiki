@@ -1,6 +1,6 @@
 ## For Windows
-* Install Erlang for Windows
-  * http://www.erlang.org/download.html
+* Install Erlang version 20.3 for Windows
+  * http://www.erlang.org/downloads/20.3
   * **NOTE:** Erlang installer must be run as an administrator for certain registry keys to be created
 * Install RabbitMQ for Windows
   * https://github.com/rabbitmq/rabbitmq-server/releases/download/v3.7.6/rabbitmq-server-3.7.6.exe
