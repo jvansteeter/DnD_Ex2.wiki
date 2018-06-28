@@ -1,0 +1,17 @@
+## For Windows
+* Install Erlang for Windows
+* * http://www.erlang.org/download.html
+* Install RabbitMQ for Windows
+* * https://github.com/rabbitmq/rabbitmq-server/releases/download/v3.7.6/rabbitmq-server-3.7.6.exe
+* Add RabbitMQ /sbin folder to your path
+* * C:\Program Files\RabbitMQ Server\rabbitmq_server-3.7.5\sbin
+* Install the Management and Web Stomp plugins
+* * `rabbitmq-plugins enable rabbitmq_management`
+* * `rabbitmq-plugins enable rabbitmq_web_stomp`
+
+## Start and Stopping the RabbitMQ Service
+* `rabbitmq-service stop`
+* `rabbitmq-service start`
+
+## Access the Management Web UI
+* http://localhost:15672
