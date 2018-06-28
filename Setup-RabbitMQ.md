@@ -3,8 +3,10 @@
   * http://www.erlang.org/download.html
 * Install RabbitMQ for Windows
   * https://github.com/rabbitmq/rabbitmq-server/releases/download/v3.7.6/rabbitmq-server-3.7.6.exe
+* Create Environment Variable
+  * RABBITMQ_SERVER = C:\Program Files\RabbitMQ Server\rabbitmq_server-3.7.5
 * Add RabbitMQ \sbin folder to your path
-  * C:\Program Files\RabbitMQ Server\rabbitmq_server-3.7.5\sbin
+  * %RABBITMQ_SERVER%\sbin
 * Install the Management and Web Stomp plugins
   * `rabbitmq-plugins enable rabbitmq_management`
   * `rabbitmq-plugins enable rabbitmq_web_stomp`
