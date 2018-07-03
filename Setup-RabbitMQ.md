@@ -12,9 +12,11 @@
   * `rabbitmq-plugins enable rabbitmq_management`
   * `rabbitmq-plugins enable rabbitmq_web_stomp`
 
-## Start and Stopping the RabbitMQ Service
+## Running RabbitMQ
+RabbitMQ can run as a service or a server (though I don't know the difference).  Sometimes on Windows one doesn't work and you need to try to the other.
 * `rabbitmq-service stop`
 * `rabbitmq-service start`
+* `rabbitmq-server`
 
 ## Access the Management Web UI
 * http://localhost:15672
