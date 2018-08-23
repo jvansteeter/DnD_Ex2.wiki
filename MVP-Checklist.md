@@ -3,3 +3,5 @@
 * Initiative
 * Change map url in encounter
 * Change canvas size to match uploaded image
+* Remove/Hide encounters from campaign page
+* Delete power for, like, all the things
