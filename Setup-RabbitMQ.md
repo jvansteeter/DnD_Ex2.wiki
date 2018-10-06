@@ -20,3 +20,14 @@ RabbitMQ can run as a service or a server (though I don't know the difference). 
 
 ## Access the Management Web UI
 * http://localhost:15672
+
+# For Server Setup
+* From https://www.digitalocean.com/community/tutorials/how-to-install-and-manage-rabbitmq
+* `apt-get    update `
+* `apt-get -y upgrade`
+* `echo "deb http://www.rabbitmq.com/debian/ testing main" >> /etc/apt/sources.list`
+* `curl http://www.rabbitmq.com/rabbitmq-signing-key-public.asc | sudo apt-key add -`
+* `apt-get update`
+* `sudo apt-get install rabbitmq-server`
+* uncomment the limit line from `sudo nano /etc/default/rabbitmq-server`
+* enable management plugin `sudo rabbitmq-plugins enable rabbitmq_management`
