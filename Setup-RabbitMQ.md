@@ -31,3 +31,14 @@ RabbitMQ can run as a service or a server (though I don't know the difference). 
 * `sudo apt-get install rabbitmq-server`
 * uncomment the limit line from `sudo nano /etc/default/rabbitmq-server`
 * enable management plugin `sudo rabbitmq-plugins enable rabbitmq_management`
+* `# To start the service:
+service rabbitmq-server start
+
+# To stop the service:
+service rabbitmq-server stop
+
+# To restart the service:
+service rabbitmq-server restart
+
+# To check the status:
+service rabbitmq-server status`
