@@ -30,3 +30,20 @@
   * `sudo service mongod stop`, `sudo service mongod restart`
 * Run MongoDB queries
   * `mongo --host 127.0.0.1:27017`
+
+# Setting Up Environment Monitoring
+* From `http://www.netinstructions.com/how-to-monitor-your-linux-machine/`
+* Install InfluxDB
+  * InfluxDB is used to store all the system data feed to it by `telegraf`, grafana then can process/display metrics from influxDB
+  * `wget https://s3.amazonaws.com/influxdb/influxdb_0.10.0-1_amd64.deb`
+  * `sudo dpkg -i influxdb_0.10.0-1_amd64.deb`
+  * `sudo service influxdb start`
+  * To run queries from the command-line `influx`
+  * connect in browser on port `8083`
+* Install Grafana
+  * `wget https://grafanarel.s3.amazonaws.com/builds/grafana_2.6.0_amd64.deb`
+  * `sudo apt-get update`
+  * `sudo apt-get install -y adduser libfontconfig`
+  * `sudo dpkg -i grafana_2.6.0_amd64.deb`
+  * `sudo service grafana-server start`
+  * connect in browser on port `3000`
