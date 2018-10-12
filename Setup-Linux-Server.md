@@ -51,7 +51,7 @@
   * `wget http://get.influxdb.org/telegraf/telegraf_0.10.2-1_amd64.deb`
   * `sudo dpkg -i telegraf_0.10.2-1_amd64.deb`
   * generate a telegraf config file and start the telegraf service
-    * `telegraf -sample-config -input-filter cpu:mem:swap:net -output-filter influxdb > telegraf.conf`
+    * `telegraf -sample-config -input-filter cpu:mem:swap:net:rabbitmq -output-filter influxdb > telegraf.conf`
     * `telegraf -config telegraf.conf`
 * **Connect Grafana to InfluxDB**
   * `[ipaddress]:3000`
