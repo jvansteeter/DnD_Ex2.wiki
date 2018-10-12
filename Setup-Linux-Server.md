@@ -8,7 +8,7 @@
 * `sudo apt-get install rabbitmq-server`
 * uncomment the limit line from `sudo vim /etc/default/rabbitmq-server`
 * enable management plugin `sudo rabbitmq-plugins enable rabbitmq_management`
-* enable the STOMP plugin `rabbitmq-plugins enable rabbitmq_web_stomp`
+* enable the STOMP plugin `sudo rabbitmq-plugins enable rabbitmq_web_stomp`
 * `# To start the service: service rabbitmq-server start`
 * `# To stop the service: service rabbitmq-server stop`
 * `# To restart the service: service rabbitmq-server restart`
