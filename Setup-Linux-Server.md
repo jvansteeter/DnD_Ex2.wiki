@@ -6,7 +6,7 @@
 * `curl http://www.rabbitmq.com/rabbitmq-signing-key-public.asc | sudo apt-key add -`
 * `apt-get update`
 * `sudo apt-get install rabbitmq-server`
-* uncomment the limit line from `sudo nano /etc/default/rabbitmq-server`
+* uncomment the limit line from `sudo vim /etc/default/rabbitmq-server`
 * enable management plugin `sudo rabbitmq-plugins enable rabbitmq_management`
 * `# To start the service: service rabbitmq-server start`
 * `# To stop the service: service rabbitmq-server stop`
