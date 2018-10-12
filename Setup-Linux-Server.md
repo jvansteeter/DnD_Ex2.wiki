@@ -58,5 +58,8 @@
   * user/password = admin/admin
   * Data Sources > Add New
   * Name: InfluxDB
+  * Check Default
   * Type: InfluxDB 0.9.x
+  * Url: http://localhost:8086
+  * Database: telegraf
   * user/pass: whatever ... doesn't really matter
