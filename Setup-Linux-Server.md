@@ -1,3 +1,9 @@
+# Just do this ...
+`wget https://s3-us-west-2.amazonaws.com/dnd-ec2-files/deploy_dnd_ec2.sh`
+`chmod 555 deploy_dnd_ec2.sh`
+`sudo su`
+`./deploy_dnd_ec2.sh`
+
 # Setting Up RabbitMQ
 * From https://www.digitalocean.com/community/tutorials/how-to-install-and-manage-rabbitmq
 * `apt-get    update `
