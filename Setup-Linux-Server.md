@@ -1,7 +1,7 @@
 # Just do this ...
+* `sudo su`
 * `wget https://s3-us-west-2.amazonaws.com/dnd-ex2/deploy_dnd_ec2.sh`
 * `chmod 555 deploy_dnd_ec2.sh`
-* `sudo su`
 * `./deploy_dnd_ec2.sh`
 
 # Setting Up RabbitMQ
