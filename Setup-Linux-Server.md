@@ -1,6 +1,7 @@
 # Just do this ...
 * `sudo su`
-* `wget https://s3-us-west-2.amazonaws.com/dnd-ex2/deploy_dnd_ec2.sh`
+* `wget https://s3-us-west-2.amazonaws.com/dnd-ex2/deploy_dnd_ec2_no_monitor.sh`
+  * or if you want monitoriting ... `wget https://s3-us-west-2.amazonaws.com/dnd-ex2/deploy_dnd_ec2.sh`
 * `chmod 555 deploy_dnd_ec2.sh`
 * `./deploy_dnd_ec2.sh`
 
